@@ -2,7 +2,7 @@
 
 A cryptocurrency portfolio calculator built in Code.org App Lab (JavaScript) as the final project for AP Computer Science Principles.
 
-**Written:** 2025, for AP CSP (uploaded to GitHub later; see the commit history for the upload date)
+**Written:** 2024, for AP CSP (uploaded to GitHub later; see the commit history for the upload date)
 **Built with:** a classmate, Joe (the project was titled "Joe + Jacob Final Project")
 
 ## What it does
